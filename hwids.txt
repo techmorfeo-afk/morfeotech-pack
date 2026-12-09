@@ -1,0 +1,15 @@
+# ==========================================================
+# LISTA DE LICENCIAS HWID - MORFEO-INYECTOR
+# ==========================================================
+# Subí este archivo a tu repositorio de GitHub (por ejemplo: hwids.txt)
+#
+# FORMATO 1 (Permanente):
+# MORFEO-1234-ABCD-5678 # Nombre del cliente
+#
+# FORMATO 2 (Con fecha de vencimiento AAAA-MM-DD):
+# MORFEO-9999-EEEE-1111|2026-12-31 # Cliente Mensual
+#
+# Para revocar un cliente, borrá su línea o ponele un # adelante.
+# ==========================================================
+
+# Pegá tu propio HWID acá abajo primero para poder probar el programa:
