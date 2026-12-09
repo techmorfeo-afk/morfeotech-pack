@@ -13,4 +13,4 @@
 # ==========================================================
 
 # Pegá tu propio HWID acá abajo primero para poder probar el programa:
-MORFEO-4FC2-652B-AB0E # Mi PC
+
